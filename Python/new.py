@@ -1,0 +1,9 @@
+x=int(input("Enter first number\n"))
+y=int(input("Enter second number\n"))
+print("The value of x=",x)
+print("The value of y=",y)
+z=x
+x=y
+y=z
+print("The swaped value of x is =",x)
+print("The swaped value of y is =",y)

@@ -1,0 +1,9 @@
+x=28
+print(x)
+print(type(x))
+x="Hello"
+print(x)
+print(type(x))
+x=3.3
+print(x)
+print(type(x))

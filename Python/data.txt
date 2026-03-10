@@ -1,0 +1,1 @@
+Hi Its my first python assignment To check wheather append works or not 
