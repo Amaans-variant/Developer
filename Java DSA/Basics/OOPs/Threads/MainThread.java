@@ -4,7 +4,7 @@ public class MainThread
 {
     public static void main(String[] args) {
         ThreadWorking t = new ThreadWorking();
-        Thread t2 = new Thread(new Thread2());
+        Thread t2 = new Thread(new ThreadM());
         System.out.println("Starting 1st");
         t.start();
         System.out.println("Starting 2nd");

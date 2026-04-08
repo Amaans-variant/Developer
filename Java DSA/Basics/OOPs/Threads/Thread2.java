@@ -1,12 +1,14 @@
 package OOPs.Threads;
 
-class Thread2 implements Runnable
+public class Thread2 extends Thread
 {
+    Customers cc;
+    Thread2(Customers c)
+    {
+        cc = c;
+    }
     public void run()
     {
-        for(int k = 1; k <= 10; k++)
-        {
-            System.out.println("K" + k);
-        }
+        cc.deposit(50000);
     }
 }
