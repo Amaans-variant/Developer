@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Filling</title>
+</head>
+
+<body>
+    <h1>University Registration Form</h1>
+    <p>Please fill out the form below to register.</p>
+    <hr>
+    <form>
+        <h3>Personal Details</h3>
+        <label for="name">First Name : </label>
+        <input type="text" name="name" id="name" placeholder="eg: Arjun">
+
+        <br><br>
+        <label for="Lname">Last Name : </label>
+        <input type="text" name="Lname" id="Lname" placeholder="eg: Kumar">
+
+        <br><br>
+        <label for="dob">DOB: </label>
+        <input type="date" name="dob" id="dob">
+
+        <br><br>
+        <label>Gender</label>
+        <br>
+        <input type="radio" name="gender" > Male
+
+        <br>
+        <input type="radio" name="gender"> Female
+
+        <br>
+        <input type="radio" name="gender"> Other
+
+        <br><br>
+        <p>Upload your Photo
+
+            <br>
+            <input type="file">
+
+            <hr>
+            <h3>Contact Information</h3>
+
+            <br>
+            <label for="mail">Email Address : </label>
+            <input type="mail" id="mail" placeholder="eg: you@gamil.com">
+
+            <br><br>
+            <label for="Phone">Phone Number : </label>
+            <input placeholder="eg: 5463474734" id="Phone">
+            <br><br>
+            <label for="address">Mailing Address: </label>
+            <br>
+            <textarea name="Address" rows="5" cols="30" id="address" placeholder="Street Address, City, State, Zip Code, Country"></textarea>
+            <br>
+            <hr>
+            <h3>Academic Information</h3>
+
+            <label>Select Your Course:</label>
+            <br>
+            <select name="course" id="course">
+            <option value="CSE">Computer Science Engineering</option>
+            <option value="EE">Electrical Engineering</option>
+            <option value="ME">Mechanical Engineering</option>
+        </select>
+            <br>
+            <br>
+            <label>Extracurricular Activities</label>
+            <br>
+            <input type="checkbox"> Sports
+            <br>
+            <input type="checkbox"> Music and Arts
+            <br>
+            <input type="checkbox"> Technology Clubs
+            <br>
+            <input type="checkbox"> Volunteering
+            <br><br>
+
+            <hr>
+            <h3>Create Your Account</h3>
+            <label>Create a Password :</label>
+            <input>
+            <br><br>
+            <label>Security Question :</label>
+            <select>
+            <option value="pet">What is your Pet name?</option>
+            <option value="colour">Your Favourite Colour.</option>
+        </select>
+            <br><br>
+            <label>Security Answer : </label>
+            <input>
+            <br><br>
+            <input type="Checkbox">I agree to the Terms and Conditions.
+            <br><br>
+            <hr>
+            <input type="Submit">
+            <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
+
+</html>

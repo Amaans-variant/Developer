@@ -1,0 +1,59 @@
+  .early{
+        background-color:red;
+        color:white;
+        padding-top:20px;
+        padding-bottom:20px;
+        border-radius:6px;
+        text-align:center;
+        font-family:Arial, Helvetica, sans-serif
+        
+    }
+    .subscribe{
+        background-color:red;
+        height:40;
+        width:120;
+        border-radius:5px;
+        border:none;
+        cursor:pointer;
+        color:white;
+        margin-right:10px;
+        transition:opacity 0.7s;
+
+    }
+    .subscribe:hover{
+        opacity:5s;
+        
+    }
+    .join{
+        background-color:white;
+        color:rgb(33, 33, 203);
+        border:solid blue;
+        height:35;
+        width:60;
+        border-radius:4px;
+        margin-right:10px;
+        cursor:pointer;
+        
+    }
+    .join:hover{
+        opacity:0.7s;
+        color:white;
+        background-color:blue;
+        box-shadow:10px 10px 30px aqua;
+    }
+    .tweet{
+        border:aqua;
+        background-color:rgb(35, 251, 251);
+        color:white;
+        height:35;
+        border-radius:4px;
+        cursor:pointer;
+    }
+    .tweet:hover{
+        opacity: 0.7s;
+        color:black;
+        box-shadow:6px 5px 8px red;
+    }
+    .video-title{
+        text-weight:bold
+    }

@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-size: 40px;
+}
+
+.Box {
+    background-color: blue;
+}
+
+.Container {
+    display: grid;
+    height: 800px;
+    width: 800px;
+    /* grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 2fr 2fr 1fr; */
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 2fr 2fr 1fr;
+    gap: 5px;
+    padding: 10px;
+}
+
+.Header {
+    /* background-color:red; */
+    grid-column-start: 1;
+    grid-column-end: 4;
+    /* text-align:center;
+     justify-items:center;
+    align-items:center; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.Sidebar {
+    /* background-color:blue; */
+    grid-row-start: 2;
+    grid-row-end: 4;
+    /* text-align:center; */
+    /* justify-items:center;
+    align-items:center;
+    padding:20px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.Content1 {
+    /* background-color:purple; */
+    grid-column: 2/4;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.Footer {
+    grid-column: 1/4;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    /* Horizontal center */
+    align-items: center;
+    /* Vertical center */
+    text-align: center;
+}
