@@ -1,0 +1,123 @@
+:root {
+    --primary: #6366f1;
+    --bg-dark: #0f172a;
+    --card-bg: rgba(30, 41, 59, 0.7);
+    --text-main: #f8fafc;
+    --accent: #4ade80;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: radial-gradient(circle at 0% 0%, #1e1b4b 0%, transparent 50%);
+}
+
+.app-container {
+    width: 90%;
+    max-width: 450px;
+    height: 85vh;
+    background: var(--card-bg);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+header {
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    text-align: center;
+}
+
+.passkey-section {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    border-radius: 12px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.passkey-section:hover {
+    background: rgba(99, 102, 241, 0.2);
+}
+
+#my-id {
+    font-family: monospace;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+#chat-box {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message {
+    padding: 10px 14px;
+    border-radius: 15px;
+    max-width: 80%;
+    font-size: 0.95rem;
+}
+
+.message.you {
+    background: var(--primary);
+    align-self: flex-end;
+    border-bottom-right-radius: 2px;
+}
+
+.message.peer {
+    background: rgba(255, 255, 255, 0.1);
+    align-self: flex-start;
+    border-bottom-left-radius: 2px;
+}
+
+.controls {
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.input-area,
+.connection-area {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+input {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 10px;
+    color: white;
+    outline: none;
+}
+
+button {
+    background: var(--primary);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.status {
+    font-size: 0.7rem;
+    text-align: center;
+    opacity: 0.6;
+}
